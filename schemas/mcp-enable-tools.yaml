@@ -289,6 +289,17 @@ actions:
         disabled: false
         scopes:
           - write
+  - target: $["paths"]["/api/v2/projects/{projectKey}/environments/{environmentKey}/contexts/{kind}/{key}"]["delete"]
+    update:
+      x-speakeasy-mcp:
+        name: delete-context
+        description: >
+          Permanently deletes a single context, by kind and key, from an
+          environment. Deletion is asynchronous and cannot be undone. For a
+          multi-context, delete each single context separately.
+        disabled: false
+        scopes:
+          - write
   - target: $.paths.*[?@['x-speakeasy-mcp'].disabled != false]
     update:
       x-speakeasy-ignore: true
