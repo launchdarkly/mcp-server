@@ -99,7 +99,7 @@ Perform a partial update to an AI Config's targeting. The request body must be a
 
 ### Using semantic patches on an AI Config
 
-To make a semantic patch request, you must append `domain-model=launchdarkly.semanticpatch` to your `Content-Type` header. To learn more, read [Updates using semantic patch](https://launchdarkly.com/docs/api#updates-using-semantic-patch).
+To make a semantic patch request, you must append `domain-model=launchdarkly.semanticpatch` to your `Content-Type` header. To learn more, read [Updates using semantic patch](https://launchdarkly.com/docs/api/overview?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=mcp_server&utm_content=mcp_server_readme#updates-using-semantic-patch).
 
 The body of a semantic patch request for updating an AI Config's targeting takes the following properties:
 

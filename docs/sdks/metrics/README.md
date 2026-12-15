@@ -2,7 +2,7 @@
 
 ## Overview
 
-Metrics track flag behavior over time when an experiment is running. The data generated from experiments gives you more insight into the impact of a particular flag. To learn more, read [Metrics](https://launchdarkly.com/docs/home/observability/metrics).
+Metrics track flag behavior over time when an experiment is running. The data generated from experiments gives you more insight into the impact of a particular flag. To learn more, read [Metrics](https://launchdarkly.com/docs/home/metrics?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=mcp_server&utm_content=mcp_server_readme).
 
 Using the metrics API, you can create, delete, and manage metrics.
 
@@ -10,7 +10,7 @@ Using the metrics API, you can create, delete, and manage metrics.
 >
 > LaunchDarkly automatically generates a metric key when you create a metric. You can use the metric key to identify the metric in API calls.
 >
-> Custom conversion/binary and custom numeric metrics also require an event key. You can set the event key to anything you want. Adding this event key to your codebase lets your SDK track actions customers take in your app as events. To learn more, read [Sending custom events](https://launchdarkly.com/docs/sdk/features/events).
+> Custom conversion/binary and custom numeric metrics also require an event key. You can set the event key to anything you want. Adding this event key to your codebase lets your SDK track actions customers take in your app as events. To learn more, read [Sending custom events](https://launchdarkly.com/docs/sdk/features/events?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=mcp_server&utm_content=mcp_server_readme).
 
 ### Importing metric events
 
@@ -18,11 +18,11 @@ The metric import API is separate from the metrics API.
 
 The metric import API lets you import metric events from your data pipeline for use with Experimentation and guarded rollouts. This means you can send your already-instrumented metrics into LaunchDarkly without writing and deploying new code for each metric.
 
-For details on the metric import API, read [Importing metric events](https://launchdarkly.com/docs/home/observability/import-events).
+For details on the metric import API, read [Importing metric events](https://launchdarkly.com/docs/home/metrics/import-events?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=mcp_server&utm_content=mcp_server_readme).
 
 > #### The metric import API uses a different base URL
 >
-> The metric import API differs from other LaunchDarkly REST APIs because it uses a different base URL: it requires `https://events.launchdarkly.com` rather than `https://app.launchdarkly.com`. For this reason, the metric import API is also not included as part of LaunchDarkly's [generated client libraries](https://launchdarkly.com/docs/api#openapi-swagger-and-client-libraries), and details are not included in the [OpenAPI specification](https://launchdarkly.com/docs/api/other/get-openapi-spec). To learn more, read [Importing metric events](https://launchdarkly.com/docs/home/observability/import-events).
+> The metric import API differs from other LaunchDarkly REST APIs because it uses a different base URL: it requires `https://events.launchdarkly.com` rather than `https://app.launchdarkly.com`. For this reason, the metric import API is also not included as part of LaunchDarkly's [generated client libraries](https://launchdarkly.com/docs/api/overview?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=mcp_server&utm_content=mcp_server_readme#openapi-swagger-and-client-libraries), and details are not included in the [OpenAPI specification](https://launchdarkly.com/docs/api/other/get-openapi-spec?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=mcp_server&utm_content=mcp_server_readme). To learn more, read [Importing metric events](https://launchdarkly.com/docs/home/metrics/import-events?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=mcp_server&utm_content=mcp_server_readme).
 
 
 ### Available Operations
@@ -333,7 +333,7 @@ run();
 
 ## patch
 
-Patch a metric by key. Updating a metric uses a [JSON patch](https://datatracker.ietf.org/doc/html/rfc6902) representation of the desired changes. To learn more, read [Updates](https://launchdarkly.com/docs/api#updates).
+Patch a metric by key. Updating a metric uses a [JSON patch](https://datatracker.ietf.org/doc/html/rfc6902) representation of the desired changes. To learn more, read [Updates](https://launchdarkly.com/docs/api/overview?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=mcp_server&utm_content=mcp_server_readme#updates).
 
 ### Example Usage
 

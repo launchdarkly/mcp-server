@@ -10,7 +10,7 @@
 
 Get a list of all audit log entries. The query parameters let you restrict the results that return by date ranges, resource specifiers, or a full-text search query.
 
-LaunchDarkly uses a resource specifier syntax to name resources or collections of resources. To learn more, read [Specifying resources in the advanced editor](https://launchdarkly.com/docs/home/account/roles/role-resources#specifying-resources-in-the-advanced-editor).
+LaunchDarkly uses a resource specifier syntax to name resources or collections of resources. To learn more, read [Specifying resources in the advanced editor](https://launchdarkly.com/docs/home/account/roles/role-resources?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=mcp_server&utm_content=mcp_server_readme#specifying-resources-in-the-advanced-editor).
 
 
 ### Example Usage
